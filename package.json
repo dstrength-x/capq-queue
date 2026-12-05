@@ -1,0 +1,13 @@
+{
+  "name": "capq-queue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local JSON queue for caption jobs",
+  "author": "Dawid Horak",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/"
+  }
+}
